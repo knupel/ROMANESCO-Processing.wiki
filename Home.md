@@ -4,7 +4,7 @@ Check the differents part, that's can help you to work – code – with Romanes
 
 ### Architecture Sketches
 - A__Romanesco_## : Sketch to set the Romanesco application.
-- A__control_## : interface slider to use the objects and the different parameters.
+- A__control_## : interface slider to use items and different parameters.
 - A__rendering_## : use it to display the Scene or Prescene work.
 - Romanesco must be coded with the Processing release
 
