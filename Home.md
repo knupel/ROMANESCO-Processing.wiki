@@ -2,6 +2,10 @@ Welcome to the ROMANESCO-Processing wiki!
 
 Check the differents part, that's can help you to work – code – with Romanesco.
 
+## WARNING
+the most information below is from the previous version development, there is a lot of improvements and changes, so the information content can be wrong ; for the moment contact me is a better solution :)
+
+Those sketches are the progress in work, writen for Processing 3.4
 ### Architecture Sketches
 - A__Romanesco_## : Sketch to set the Romanesco application.
 - A__control_## : interface slider to use items and different parameters.
