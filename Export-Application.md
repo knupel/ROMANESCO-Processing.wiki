@@ -4,7 +4,7 @@
 - Create a main folder `Romanesco_##`, in this one create a folder named `sources`.
 
 ### sources folder
-- In `sources` you create `preferences` `ìmport`  and `items` folder
+- In `sources` you create `preferences` `ìmport`  and `items` folders
 
 ### preferences folder
 - Copy and paste all the files from the github project `software_##/sources/preferences`.
