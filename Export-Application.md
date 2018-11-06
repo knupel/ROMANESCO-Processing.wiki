@@ -29,10 +29,10 @@
 In each sketch you have on the top of main tab different setting to export this one.
 
 ### Sketch: A__Romanesco_32
-Nothing particular to for export, just give a name you want for your launcher !
+Nothing particular to do for exportation, just give a name you want for your launcher !
 
 ### Sketch A__control_32
-Select which mode 'DEV MOD' 'DIRECT' or 'LIVE' you want and disable the other 
+Select which mode `DEV MOD` `DIRECT` or `LIVE` you want and disable the other 
 ```
 // DEV MOD
 boolean DEV_MODE = true; // inter alia, path preferences folder, curtain
