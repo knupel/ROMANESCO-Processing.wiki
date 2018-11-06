@@ -25,8 +25,40 @@
  - In "import" folder, you drop your "font" folder and you can drop or add "bitmap", "karaoke", "movie" and "svg" folder. After you can use this folder to add your files.svg in "svg", files.mov in "movie", files.txt in "karaoke", files.png or files.jpg in "bitmap" folder.
 - Becareful, if you change or add new sliders in the file "sliderListEN.csv" or "sliderListFR.csv" don't forget to copy in your folder application, because if you don't do that the controler make a crash and you don't know why :)
 
-### Export app
+## Export app
 In each sketch you have on the top of main tab different setting to export this one.
+
+### Sketch: A__Romanesco_32
+Nothing particular to for export, just give a name you want for your launcher !
+
+### Sketch A__control_32
+Select which mode 'DEV MOD' 'DIRECT' or 'LIVE' you want and disable the other 
+```
+// DEV MOD
+boolean DEV_MODE = true; // inter alia, path preferences folder, curtain
+boolean LIVE = false;
+boolean MIROIR = false;
+boolean KEEP_BUTTON_ITEM_STATE = true;
+
+
+// DIRECT
+/*
+boolean LIVE = false;
+boolean MIROIR = false;
+boolean KEEP_BUTTON_ITEM_STATE = true;
+boolean DEV_MODE = false;  // inter alia, path preferences folder, curtain
+*/
+
+
+// LIVE
+/*
+boolean LIVE = true;
+boolean MIROIR = false;
+boolean KEEP_BUTTON_ITEM_STATE = true;
+boolean DEV_MODE = false; // inter alia, path preferences folder, curtain
+*/
+```
+
 
 - Check your internet connexion and run.
 
