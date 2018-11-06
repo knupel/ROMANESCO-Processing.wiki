@@ -1,29 +1,19 @@
-## Code and Export
-- Create a new tab with a clean sub class "SuperRomanesco" in Prescene Sketch
-- Give a number ID to this one. This number must be in the series of the other. No interruption from the first item ID to the last ID.
-- When your code is done, run the Prescene to create the index of your items in the folder `index_romanesco_objects.csv : Prescene-#/preferences/objects` paste this one in the to the folder `Controleur-#/preferences/objects`.
-- Change or add a thumbnail for your object `Controleur_##/data/thumbnail/.../file`+`className`+`.png` there is 4 pic for each object. Size 22x22 pixel in png mode. You can use the illustrator file in the [MISC/design/picto](MISC/design/Picto) folder.
-- Run the sketch Controleur
-- If your code works fine, you can past your brick in the folder `Scene-##`
 
 ## Built Romanesco on OSX
 - Before export your sketches
-- Create a main folder, in this one create a folder named "sources".
-- In "sources" you create "preferences" folder
-- In "preferences" you drop :
- - "background_shader" folder
- - "Font" folder 
- - "network" folder 
- - "objects" folder 
- - "pixel" folder
- - sketchProperty.csv file
- - "setting" folder 
- - shaderBackgroundList.csv file 
- - sliderListEN.csv file
- - sliderListFR.csv file
-- In "sources" you create "import" folder
- - In "import" folder, you drop your "font" folder and you can drop or add "bitmap", "karaoke", "movie" and "svg" folder. After you can use this folder to add your files.svg in "svg", files.mov in "movie", files.txt in "karaoke", files.png or files.jpg in "bitmap" folder.
-- Becareful, if you change or add new sliders in the file "sliderListEN.csv" or "sliderListFR.csv" don't forget to copy in your folder application, because if you don't do that the controler make a crash and you don't know why :)
+- Create a main folder `Romanesco_##`, in this one create a folder named `sources`.
+
+### sources folder
+- In `sources` you create `preferences` `ìmport`  and `items` folder
+
+### preferences folder
+- Copy and paste all the files from the github project `software_##/sources/preferences`.
+
+### import folder
+- Copy and paste all the files from the github project `software_##/sources/import/font`. You don't need to copy the media.
+
+### items folder
+- Copy and paste all the files from the github project `software_##/sources/items`.
 
 ## Export app
 In each sketch you have on the top of main tab different setting to export this one.
@@ -135,17 +125,21 @@ and for the full screen rendering
 ### Naming app
 This part is very important to launch correctly the application
 
-Sketch: A__Romanesco_## > become Romanesco_##
+Sketch: A__Romanesco_##.pde 
+> become `Romanesco_##`
 
-Sketch A__control_## 
+Sketch: A__control_##.pde
 > become for `DIRECT` mode: `control_##`
+
 > become for `LIVE` mode: `control_##_live`
 
-Sketch A__rendering_##
+Sketch: A__rendering_##.pde
 > become for `PRESCENE FULL RENDERING` mode: `prescene_##`
+
 > become for `PRESCENE PREVIEW` mode: `prescene_##_live`
 
 > become for `SCENE LIVE` mode and window settings: `scene_##_live`
+
 > become for `SCENE LIVE` mode and fullScreen settings: `scene_##_live_fullscreen`
 
 
