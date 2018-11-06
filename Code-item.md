@@ -1,5 +1,5 @@
 ### item tab
-- Create a new tab with a clean sub class "SuperRomanesco" in 'A__rendering_##`sketch
+- Create a new tab with a clean sub class `SuperRomanesco` in `A__rendering_##`sketch
 - Give a number ID to this one. This number must be in the series of the other. No interruption from the first item ID to the last ID.
 - When your code is done, run the sketch to write the file index `index_romanesco_items.csv` of your items in the folder  : `sources/preferences/`
 
