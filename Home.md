@@ -1,7 +1,7 @@
 Welcome to the ROMANESCO-Processing wiki!
 
 Check the differents part, that's can help you to work – code – with Romanesco.
-Main folder is software_## https://github.com/StanLepunK/ROMANESCO-Processing/tree/master/Software_dev
+Main folder to developement is [here](https://github.com/StanLepunK/ROMANESCO-Processing/tree/master/A_DEVELOPEMENT) 
 
 ## WARNING
 the most information below is from the previous version development, there is a lot of improvements and changes, so the information content can be wrong ; for the moment contact me is a better solution :)
