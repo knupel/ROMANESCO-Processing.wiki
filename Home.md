@@ -3,10 +3,10 @@ Welcome to the ROMANESCO-Processing wiki!
 Check the differents part, that's can help you to work – code – with Romanesco.
 
 ## SKETCH
-Main folder to developement is [here](https://github.com/StanLepunK/ROMANESCO-Processing/tree/master/A_DEVELOPEMENT) 
+Main folder for developement is [here](https://github.com/StanLepunK/ROMANESCO-Processing/tree/master/A_DEVELOPEMENT) 
 
 ### LIBRARIES
-to see the list or download link for libraries [here](https://github.com/StanLepunK/ROMANESCO-Processing/tree/master/external%20lib%20Processing)
+to see the list or download link for libraries is [here](https://github.com/StanLepunK/ROMANESCO-Processing/tree/master/external%20lib%20Processing)
 ## WARNING
 the most information below is from the previous version development, there is a lot of improvements and changes, so the information content can be wrong ; for the moment contact me is a better solution :)
 
