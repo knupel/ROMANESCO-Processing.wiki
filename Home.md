@@ -1,8 +1,12 @@
 Welcome to the ROMANESCO-Processing wiki!
 
 Check the differents part, that's can help you to work – code – with Romanesco.
+
+## SKETCH
 Main folder to developement is [here](https://github.com/StanLepunK/ROMANESCO-Processing/tree/master/A_DEVELOPEMENT) 
 
+### LIBRARIES
+to see the list or download link for libraries [here](https://github.com/StanLepunK/ROMANESCO-Processing/tree/master/external%20lib%20Processing)
 ## WARNING
 the most information below is from the previous version development, there is a lot of improvements and changes, so the information content can be wrong ; for the moment contact me is a better solution :)
 
@@ -13,8 +17,7 @@ Those sketches are the progress in work, writen for Processing 3.4
 - A__rendering_## : use it to display the Scene or Prescene work.
 - Romanesco must be coded with the Processing release
 
-### Additional libraries
-https://github.com/StanLepunK/ROMANESCO-Processing/tree/master/external%20lib%20Processing
+
 
 ### Memory
 Romanesco Prescene and Scene need a lot of memory to run in processing. You will maybe need to increase the Processing memory.
