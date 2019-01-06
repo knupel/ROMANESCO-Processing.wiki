@@ -12,6 +12,9 @@ Those sketches are the progress in work, writen for Processing 3.4
 - A__rendering_## : use it to display the Scene or Prescene work.
 - Romanesco must be coded with the Processing release
 
+### Additional libraries
+https://github.com/StanLepunK/ROMANESCO-Processing/tree/master/external%20lib%20Processing
+
 ### Memory
 Romanesco Prescene and Scene need a lot of memory to run in processing. You will maybe need to increase the Processing memory.
 
